@@ -300,11 +300,12 @@ AI经历:
     累计充值: 870￥ / 累计消费: 865.71￥
     个人 key: 242.96￥ / 3,436,447,947 Tokens / 16,880 次请求（与国赛 key 分离）
     账户总计: 7,533,845,950 Tokens
+  三平台 Token 总量: 23,464,182,618（DeepSeek + GLM Coding Plan + ChatGPT Plus；2026-11-11 用户提供，对外材料用"234.6 亿+"口径）
 ```
 
 ### 6.3 工具与模型使用
 
-- 常用：CC（2025-11 至今近 1 年，主力）、**ChatGPT（Codex，2026-09 起新增——计费便宜）**、codex、opencode、deepcode（官方版+个人定制 DeepGem）、**dsh（@deepseek-ai/dsh，2026-08 起实验——dsh-feishu-spike 插件即其生态；2026-10-19 全局规则 `~/.dsh/AGENTS.md` 建成，全局指令唯一入口，skills 经 `~/.agents/skills` symlink 直连 SSOT）**、Trae IDE/Work、Cursor（曾购两次 20$ 订阅用 Opus 4.6/5）、VM 中 OpenClaw——**随时切换**
+- 常用：CC（2025-11 至今近 1 年，主力）、**ChatGPT（Codex，2026-09 起新增——计费便宜）**、codex、opencode、deepcode（官方版+个人定制 DeepGem）、**dsh（@deepseek-ai/dsh，2026-08 起实验——dsh-feishu-spike 插件即其生态；2026-10-19 全局规则 `~/.dsh/AGENTS.md` 建成，全局指令唯一入口，skills 经 `~/.agents/skills` symlink 直连 SSOT）**、**Qoder CN 版（2026-10-15 起装——阿里系；2026-11-04 全局规则 `~/.qoder-cn/AGENTS.md` 建成，全局指令=用户配置目录下 AGENTS.md，自带 skills 视图与 SSOT 有同名词条）**、**ZCode（智谱 GLM coding plan 桌面版，Electron，`C:\Program Files\ZCode`；2026-11-24 全局规则 `~/.zcode/AGENTS.md` 建成，CLAUDE.md 仅作 onboarding 迁移源）**、Trae IDE/Work、Cursor（曾购两次 20$ 订阅用 Opus 4.6/5）、VM 中 OpenClaw——**随时切换**
 - 模型轨迹：glm-4.5 → glm-5.3（flash 少用）、deepseek-v4 全系、Trae 支持模型
 - 操作入口偏好：有 Desktop 先用 Desktop、无 Desktop 再用 CLI；唯一例外 CC 直接用 CLI（自认为 CC CLI 比 Desktop 好用，2026-11-03 自述、自称可能有偏见）
 - 协作编制（2026-11-03 定）：**Codex（GPT-6.1 Sol）= 编排者**——由用户直接管辖，负责指挥调度与派遣；**DSH（DeepSeek v4.1-Flash 1017）与 CC（Claude Code，GLM-5.3-Flash）= 执行者**，听从 Codex 派遣
@@ -336,6 +337,7 @@ AI经历:
 | 数据 | GitHub 提交统计：Trace 364 / DeepGem 326 / Jeenith 121 / TerraScribe 100 次（2026-10 快照，源：闪光点挖掘/新文件1.txt） |
 
 > 荣誉来源清单：`D:\Desktop\Claude临时对话\天津市资助育人宣传大使评选\Resources\荣誉-王喆.txt`（获奖后同步更新本表与 `D:\Desktop\个人荣誉及AI&Agent使用经历.md`）。
+> 进行中申报：2025-2026 学年"新职百工"之星（电信学院，视频+PPT 截止 2026-11-12 9:00；表单文字项已填完、视频待交；产物在 `D:\Desktop\Claude临时对话\2025-2026学年"新职百工"之星\`——4 分钟讲稿+竞评 PPT。三平台 Token 总量口径见 §6.2）。2026-11-14 华北五省计算机应用大赛决赛（TerraScribe/慧勘智笔，用户任项目经理）。
 
 ### 6.6 待确认 → 已确认（2026-10-20 清理）
 

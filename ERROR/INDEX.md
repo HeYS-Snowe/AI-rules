@@ -14,6 +14,7 @@
 - [inline-span-transform-ignored](entries/inline-span-transform-ignored.md) — 裸 span（非替换 inline）不可 transform，transform 计算值存在但被静默忽略，需 display:inline-block
 - [catch-comment-claims-phantom-mechanism](entries/catch-comment-claims-phantom-mechanism.md) — 空 catch 注释声称"由别处弹出"但该机制不存在——采信注释前先验证机制真实存在
 - [scroll-snap-container-mismatch](entries/scroll-snap-container-mismatch.md) — overflow 滚动容器与 JS 操纵的滚动器错位（scroll-snap 挂子容器而 JS 用 window.scrollTo），滚动静默失败
+- [self-test-shares-reference-with-oracle](entries/self-test-shares-reference-with-oracle.md) — 比对器自检直接复用预期对象的引用，"故意改坏"的自检照样通过（隐性错误）：自检样本须深拷贝，且反向自检必须存在
 
 ### config
 
@@ -50,10 +51,16 @@
 - [terminal-glyph-width-mismatch](entries/terminal-glyph-width-mismatch.md) — 终端字符宽度三方（Ink 测量/终端渲染/项目自算）不一致导致动画帧抖动，修复靠实测不靠猜测
 - [hidden-message-breaks-sequence-asserts](entries/hidden-message-breaks-sequence-asserts.md) — 新增隐藏消息打破角色序列断言，测试定位须 visibility 过滤
 - [migration-script-not-idempotent](entries/migration-script-not-idempotent.md) — 迁移脚本必须幂等——数据已被迁移后重跑会二次嵌套目录
+- [electron-contextbridge-renderer-inject-bypassed](entries/electron-contextbridge-renderer-inject-bypassed.md) — contextBridge 渲染侧替换 invoke"看似成功"实不可达（跨上下文代理），注入验证须调用计数探针+主进程注入（可复现做法：--inspect + ipcMain._invokeHandlers，见条目方案一）
 
 ---
 
 ## 按标签
+
+### electron / testing
+
+- [electron-contextbridge-renderer-inject-bypassed](entries/electron-contextbridge-renderer-inject-bypassed.md)
+- [self-test-shares-reference-with-oracle](entries/self-test-shares-reference-with-oracle.md)
 
 ### deepcode
 

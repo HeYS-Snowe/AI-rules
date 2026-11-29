@@ -5,7 +5,7 @@
 
 ## 〇、工具适配（本机实际环境）
 
-> **SSOT（2026-09-28 起）**：`D:\Code\.AI-TOOLS\.skills` —— 203 个有效 skill 实体（+58 散文件）。
+> **SSOT（2026-09-28 起）**：`D:\Code\.AI-TOOLS\.skills` —— 206 个有效 skill 实体（+58 散文件）。
 > 以下路径均为指向 SSOT 的 **symlink 视图**，内容实时一致，增删 skill 只操作 SSOT：
 > `.agents/skills`（junction，AI Resource Hub 主副本）→ `D:\Code\.AI-TOOLS\.skills\{skill-name}`；`.ai-resource-hub/skills` = `.cc-switch/skills`（=`~/.deepcode/skills`）= `.claude/skills` = `.codex/skills`（应用软连接分发，同步方式已设为软连接）
 > 剔除/归档区：`D:\Code\.AI-TOOLS\_archived-skills\`（可恢复，zip 备份另在 Skill_zips）
@@ -90,6 +90,7 @@ L3 按需索引    —— 其余全部：任务匹配本文件触发条件时，
 | industrial-brutalist-ui / theme-factory / stitch-design-taste / redesign-existing-projects | 风格/主题/重构 |
 | landing-page-design | 落地页从零构建（intake 批量提问/页面结构/转化文案/视觉系统数值规则；redesign-existing-projects 的配套 skill，同作者 elayadesign——redesign 管改造、landing 管新建） |
 | figma-designer | Figma 内设计（真变量/命名文本样式/auto layout 全绑定/组件全状态/Foundations 画板随 token 自更新）；**依赖官方 figma skills（figma-use 等，未装）与 Figma MCP（本机 Figma AI Bridge 已配置）**——依赖补齐前部分生效（2026-11-04 装，elayadesign） |
+| app-logo-design | App Logo/应用图标设计与重做（产品判断四行确认→视觉命题→六类风格→Android/iOS 双平台图标资源包交付；区分品牌标志/App 图标/UI 图标三义；2026-11-08 装，simple0926） |
 | web-artifacts-builder / image-to-code / imagegen-frontend-web / imagegen-frontend-mobile / gpt-image-2 | 图片生成/代码还原 |
 | canvas / canvas-design / algorithmic-art / brandkit / brand-guidelines | 视觉/品牌 |
 | website-to-design-md | 网页转 DESIGN.md 设计系统 |
@@ -190,7 +191,7 @@ L3 按需索引    —— 其余全部：任务匹配本文件触发条件时，
 
 ```markdown
 ## Skills（三级加载）
-- 真实存储：`C:\Users\aaa\.cc-switch\skills`（158 个有效 skill，本工具自动扫描/由 cc-switch 分发）
+- 真实存储：`C:\Users\aaa\.cc-switch\skills`（206 个有效 skill，本工具自动扫描/由 cc-switch 分发）
 - 加载策略与全量索引：`D:\Code\.Rules\common\core\skill-registry.md`（L1 全局白名单 / L2 项目注册 / L3 按需索引）
 - 新装 skill 后必须登记到 skill-registry.md 分类索引
 ```
